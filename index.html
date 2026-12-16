@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ozzie · UI/UX &amp; Visual Designer</title>
+  <meta name="description" content="Ozzie is the design studio of Özkan, an independent UI/UX and visual designer in İzmir. Websites, mobile and SaaS products, design systems and brand identities for startups, brands, agencies and product teams.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0D1017">
+
+  <link rel="canonical" href="https://ozziedesignstudio.com/">
+
+  <!-- Social share card. og:image needs the full address, or LinkedIn and WhatsApp won't show it. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ozziedesignstudio.com/">
+  <meta property="og:site_name" content="Ozzie Design Studio">
+  <meta property="og:title" content="Ozzie · UI/UX &amp; Visual Designer">
+  <meta property="og:description" content="UI/UX and visual design for websites, digital products and brand identities. Based in İzmir, working with clients worldwide.">
+  <meta property="og:image" content="https://ozziedesignstudio.com/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <script src="assets/js/main.js" defer></script>
+
+  <!-- Analytics (cookie-free). Create a free GoatCounter account, replace YOURCODE and remove the comment marks.
+  <script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  -->
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Özkan",
+    "brand": { "@type": "Brand", "name": "Ozzie" },
+    "url": "https://ozziedesignstudio.com/",
+    "jobTitle": "UI/UX & Visual Designer",
+    "email": "mailto:ozziedesignstudio@hotmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/%C3%B6zkan-akk%C4%B1n-686118241/",
+      "https://www.behance.net/zkanakkn",
+      "https://www.instagram.com/ozkanakkin/"
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "İzmir", "addressCountry": "TR" },
+    "knowsAbout": ["UI design", "UX design", "Design systems", "Brand identity", "Web design"]
+  }
+  </script>
+</head>
+<body>
+  <!-- Icons & logo, used via <svg><use href="#id"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M5.5 4.5h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 16 16"><path d="M8 13V3M3.5 7.5L8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 16 16"><rect x="5.25" y="5.25" width="8.5" height="8.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M10.75 3.25A1.5 1.5 0 0 0 9.25 2.25h-5.5a1.5 1.5 0 0 0-1.5 1.5v5.5a1.5 1.5 0 0 0 1 1.41" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.75" fill="currentColor" opacity=".14"/><path d="M6.25 10.25l2.5 2.5 5-5.25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-brand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="9" cy="9" r="5.75"/><rect x="11.25" y="11.25" width="9.5" height="9.5" rx="2.25"/></g></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.75" y="4.25" width="18.5" height="15.5" rx="2.75"/><path d="M2.75 9h18.5"/></g><g fill="currentColor"><circle cx="5.9" cy="6.65" r=".95"/><circle cx="8.65" cy="6.65" r=".95"/></g></symbol>
+    <symbol id="i-product" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6.25" y="2.75" width="11.5" height="18.5" rx="3"/><path d="M10.5 18h3"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.25"/><path d="M8 4.75V8l2.25 1.5"/></g></symbol>
+    <symbol id="i-expand" viewBox="0 0 16 16"><path d="M9.5 2.75h3.75V6.5M6.5 13.25H2.75V9.5M13.25 2.75L9 7M2.75 13.25L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M6 3.5L10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 16 16"><path d="M8 1.5l1.9 4.1 4.5.5-3.35 3 .95 4.4L8 11.3 4 13.5l.95-4.4L1.6 6.1l4.5-.5z" fill="currentColor"/></symbol>
+    <!-- Logo: "Ozzie" wordmark (from assets/img/logo/logo-black.svg, top part without "Design Studio").
+         Letters use the text colour; the pen nib and the arrow follow the site accent (--logo-accent). The original files in assets/img/logo keep the orange. -->
+    <symbol id="logo-word" viewBox="0 0 332 97">
+      <g fill="currentColor">
+        <path d="M331.208 58.584C331.208 59.5158 331.181 60.4653 331.128 61.4325C331.017 63.4612 329.29 64.984 327.259 64.984H281.288C281.629 69.4213 283.037 72.8347 285.512 75.224C288.072 77.528 291.186 78.68 294.856 78.68C299.606 78.68 303.098 76.9367 305.33 73.4501C305.961 72.4657 306.996 71.768 308.165 71.768H328.257C328.91 71.768 329.388 72.3829 329.202 73.0082C327.955 77.2084 325.892 81.019 323.016 84.44C319.944 88.1947 316.061 91.1387 311.368 93.272C306.674 95.4053 301.426 96.472 295.624 96.472C288.626 96.472 282.397 94.9787 276.936 91.992C271.474 89.0053 267.208 84.7387 264.136 79.192C261.064 73.6453 259.528 67.16 259.528 59.736C259.528 52.312 261.021 45.8267 264.008 40.28C267.08 34.7333 271.346 30.4667 276.808 27.48C282.269 24.4933 288.541 23 295.624 23C302.536 23 308.68 24.4507 314.056 27.352C319.432 30.2533 323.613 34.392 326.6 39.768C329.672 45.144 331.208 51.416 331.208 58.584ZM308.808 52.824C308.808 49.0693 307.528 46.0827 304.968 43.864C302.408 41.6453 299.208 40.536 295.368 40.536C291.698 40.536 288.584 41.6027 286.024 43.736C283.549 45.8693 282.013 48.8987 281.416 52.824H308.808Z"/>
+        <path d="M247.018 25C249.227 25 251.018 26.7909 251.018 29V92.424C251.018 94.6331 249.227 96.424 247.018 96.424H233.13C230.921 96.424 229.13 94.6331 229.13 92.424V29C229.13 26.7909 230.92 25 233.13 25H247.018Z"/>
+        <path d="M125.61 78.376H152.586C154.795 78.376 156.586 80.1669 156.586 82.376V92.424C156.586 94.6331 154.795 96.424 152.586 96.424H105.162C102.953 96.424 101.162 94.6331 101.162 92.424V79.016L130.858 43.048H105.418C103.209 43.048 101.418 41.2571 101.418 39.048V29C101.418 26.7909 103.209 25 105.418 25H151.946C154.155 25 155.946 26.7909 155.946 29V42.408L125.61 78.376Z"/>
+        <path d="M189.017 78.376H215.993C218.202 78.376 219.993 80.1669 219.993 82.376V92.424C219.993 94.6331 218.202 96.424 215.993 96.424H168.569C166.36 96.424 164.569 94.6331 164.569 92.424V79.016L194.265 43.048H168.825C166.616 43.048 164.825 41.2571 164.825 39.048V29C164.825 26.7909 166.616 25 168.825 25H215.353C217.562 25 219.353 26.7909 219.353 29V42.408L189.017 78.376Z"/>
+        <path d="M47.0003 4C55.4481 4 63.1711 5.96252 70.1683 9.8877C77.2509 13.813 82.7982 19.2751 86.8089 26.2725C90.9047 33.2697 92.9525 41.163 92.9525 49.9521C92.9524 58.7413 90.9048 66.6772 86.8089 73.7598C85.074 76.7236 83.077 79.4106 80.8216 81.8232L79.9886 80.9902V73.6367C79.9885 72.5235 79.2565 71.5437 78.2005 71.2168L78.1995 71.2158L65.4769 67.3037C68.9451 62.7436 70.6809 56.9604 70.681 49.9521C70.681 42.0161 68.5047 35.7011 64.1526 31.0078C59.886 26.2292 54.1683 23.8398 47.0003 23.8398C39.7473 23.8399 33.945 26.1868 29.5931 30.8799C25.3264 35.5732 23.1927 41.9308 23.1927 49.9521C23.1927 57.8881 25.3264 64.2458 29.5931 69.0244C33.945 73.7174 39.7474 76.0644 47.0003 76.0645C49.9905 76.0645 52.7279 75.646 55.2132 74.8145L59.7718 89.6328V89.6348C60.0986 90.6905 61.0785 91.4217 62.1917 91.4219H67.721C61.382 94.4948 54.475 96.0322 47.0003 96.0322C38.5524 96.0322 30.787 94.0688 23.7044 90.1436C16.7073 86.2182 11.1181 80.757 6.93683 73.7598C2.84089 66.6772 0.792321 58.7414 0.792297 49.9521C0.792297 41.1629 2.84094 33.2697 6.93683 26.2725C11.1181 19.2752 16.7071 13.813 23.7044 9.8877C30.787 5.96242 38.5524 4.00006 47.0003 4Z"/>
+      </g>
+      <g style="fill:var(--logo-accent, #D76500)">
+        <path d="M61.8781 88.1196C62.049 88.6721 62.5619 89.0536 63.1406 89.0536H69.8346L73.3985 92.6185C73.6616 92.8816 73.9903 93 74.3323 93C74.6742 93 75.003 92.8685 75.266 92.6185L81.1841 86.6989C81.306 86.5772 81.4027 86.4326 81.4687 86.2735C81.5347 86.1144 81.5687 85.9438 81.5687 85.7715C81.5687 85.5992 81.5347 85.4286 81.4687 85.2695C81.4027 85.1103 81.306 84.9658 81.1841 84.8441L77.6201 81.2791V74.5834C77.6201 74.0046 77.2387 73.4915 76.6863 73.3205L59.5766 68.0586C59.2444 67.9559 58.885 67.9891 58.5771 68.1507L67.7304 77.3064C67.9408 77.2538 68.1644 77.2143 68.4011 77.2143C69.8477 77.2143 71.0313 78.3983 71.0313 79.8453C71.0313 81.2923 69.8477 82.4762 68.4011 82.4762C66.9544 82.4762 65.7708 81.2923 65.7708 79.8453C65.7708 79.6085 65.8103 79.3849 65.8629 79.1744L56.7228 70.0187C56.565 70.3212 56.5255 70.6764 56.6176 71.0184L61.8781 88.1196Z"/>
+        <path d="M240.255 0.117004C240.182 -0.0390021 239.955 -0.039001 239.882 0.117005L231.588 17.7134C231.507 17.8863 231.693 18.0631 231.867 17.9779L237.309 15.3131C238.166 14.8935 239.111 14.6751 240.069 14.6751C241.027 14.6751 241.971 14.8935 242.828 15.3131L248.27 17.9779C248.444 18.0631 248.63 17.8863 248.549 17.7134L240.255 0.117004Z"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Page background: slow, faint light clouds (CSS). main.js lets them wander as the page scrolls
+       and adds a soft light that follows the mouse. -->
+  <div class="page-glow" data-glow aria-hidden="true">
+    <span class="glow glow--a"></span>
+    <span class="glow glow--b"></span>
+    <span class="glow glow--c"></span>
+    <span class="glow glow--cursor"></span>
+  </div>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" data-header>
+    <div class="site-header__inner container">
+      <a class="brand" href="#top" aria-label="Ozzie, back to top">
+        <svg class="logo" viewBox="0 0 332 97" aria-hidden="true" focusable="false"><use href="#logo-word"/></svg>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="btn btn--primary btn--sm site-header__cta" href="#contact">Get a quote</a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">
+          <span>Menu</span><span class="menu-toggle__lines" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary" href="#contact">Get a quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+      <div class="hero__content">
+        <p class="badge"><span class="badge__dot" aria-hidden="true"></span>Available for new projects</p>
+        <h1 class="hero__title" id="hero-title">I design interfaces people understand <span>at first glance.</span></h1>
+        <p class="hero__lead">I’m Özkan, a UI/UX and visual designer based in İzmir with over six years of experience. I work with startups and growing brands on websites, digital products and brand identities, from early research to developer handoff.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--primary" href="#contact">Get a quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--secondary" href="#work">See my work</a>
+        </div>
+        <ul class="pills hero__services" aria-label="Services">
+          <li class="pill pill--outline">Websites &amp; landing pages</li>
+          <li class="pill pill--outline">Mobile &amp; SaaS products</li>
+          <li class="pill pill--outline">Design systems</li>
+          <li class="pill pill--outline">Brand identity</li>
+        </ul>
+      </div>
+
+      <!-- PHOTO FRAME: a design canvas. On load the logo's pen nib draws the "O" that frames the
+           portrait; on hover (tap on phones) the circle opens to the whole photo and the frame is
+           "selected" like in Figma. Tags and Özkan's cursor float around it (see README).
+           Photo settings on the <img>:
+           · --focus: which part of the photo stays in view in the full frame (x% y%; 50% 100% keeps the shoes).
+           · --face-x / --face-y / --face-zoom: move and zoom the photo so the face sits in the circle.
+             Change these if you swap the photo. -->
+      <div class="hero__visual" data-photo>
+        <span class="photo-label" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 1v10M8.5 1v10M1 3.5h10M1 8.5h10"/></svg>Özkan</span>
+        <figure class="hero__photo">
+          <div class="hero__photo-disc">
+            <img src="assets/img/ozzie-photo.jpeg" alt="Portrait of Özkan" width="1170" height="1560"
+                 style="--focus: 50% 100%; --face-x: -7%; --face-y: 19%; --face-zoom: 1.45"
+                 fetchpriority="high" decoding="async" onerror="this.remove()">
+          </div>
+          <svg class="hero__pen" viewBox="0 0 100 125" aria-hidden="true" focusable="false">
+            <circle class="hero__pen-track" cx="50" cy="56" r="38"/>
+            <circle class="hero__pen-ring" cx="50" cy="56" r="38" pathLength="1" transform="rotate(45 50 56)"/>
+            <g class="hero__pen-nib">
+              <!-- the pen nib from the logo, pointing into the circle -->
+              <path transform="translate(88 56) rotate(-45) scale(.42) translate(-57.2 -68.6)" d="M61.8781 88.1196C62.049 88.6721 62.5619 89.0536 63.1406 89.0536H69.8346L73.3985 92.6185C73.6616 92.8816 73.9903 93 74.3323 93C74.6742 93 75.003 92.8685 75.266 92.6185L81.1841 86.6989C81.306 86.5772 81.4027 86.4326 81.4687 86.2735C81.5347 86.1144 81.5687 85.9438 81.5687 85.7715C81.5687 85.5992 81.5347 85.4286 81.4687 85.2695C81.4027 85.1103 81.306 84.9658 81.1841 84.8441L77.6201 81.2791V74.5834C77.6201 74.0046 77.2387 73.4915 76.6863 73.3205L59.5766 68.0586C59.2444 67.9559 58.885 67.9891 58.5771 68.1507L67.7304 77.3064C67.9408 77.2538 68.1644 77.2143 68.4011 77.2143C69.8477 77.2143 71.0313 78.3983 71.0313 79.8453C71.0313 81.2923 69.8477 82.4762 68.4011 82.4762C66.9544 82.4762 65.7708 81.2923 65.7708 79.8453C65.7708 79.6085 65.8103 79.3849 65.8629 79.1744L56.7228 70.0187C56.565 70.3212 56.5255 70.6764 56.6176 71.0184L61.8781 88.1196Z"/>
+            </g>
+          </svg>
+        </figure>
+        <span class="photo-sel" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="photo-size" data-photo-size aria-hidden="true" hidden></span>
+        <span class="photo-tag photo-tag--time" aria-hidden="true" hidden><i></i>İzmir · <b data-photo-clock></b></span>
+        <span class="photo-tag photo-tag--years" aria-hidden="true">6+ years designing</span>
+        <span class="photo-cursor" aria-hidden="true"><span class="photo-cursor__float"><svg viewBox="0 0 16 16"><path d="M2 1.5l11.5 5.4-5 1.5-2 4.9z"/></svg><b><span class="photo-cursor__chat">Hi, I’m </span>Özkan</b></span></span>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ Selected work ============ -->
+    <!-- Projects: see README ("Proje kartları") for covers, gallery screens and colours.
+         "View all on Behance" links to the Behance profile. -->
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <header class="section-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 id="work-title">Recent projects</h2>
+        </div>
+        <a class="btn btn--secondary btn--sm" href="https://www.behance.net/zkanakkn" target="_blank" rel="noopener">View all on Behance <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </header>
+
+      <!-- PROJECTS. Each card: a cover on the dark canvas with the original screens (never recoloured),
+           the name, a short category and the project's own palette (the dots on the right).
+           --pc is the project's main colour: on hover it lights the cover and the card's edge.
+           Cover screens come from assets/img/work/web (light copies of the originals in assets/img/work);
+           the gallery that opens on click uses the sharper copies in assets/img/work/full, listed in each
+           card's <template class="work-card__screens">. -->
+      <ul class="work-grid">
+        <!-- 01 · PurpleDrill -->
+        <li class="work-card" data-reveal style="--pc: #9B6DE9">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="PurpleDrill: the live progress dashboard in front of the Threat Box screen">
+              <div class="cover__stage">
+                <div class="cover__window cover__window--back"><img src="assets/img/work/web/purpledrill-2.jpg" alt="" width="1200" height="1055" loading="lazy" decoding="async"></div>
+                <div class="cover__window cover__window--front"><img src="assets/img/work/web/purpledrill-1.jpg" alt="" width="1200" height="1055" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">PurpleDrill</h3>
+                <p class="work-card__cat">Cybersecurity drills · SaaS dashboard</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #9B6DE9"></i><i style="--c: #E5484D"></i><i style="--c: #121117"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View all PurpleDrill screens"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <!-- The screens the gallery shows when this card is clicked (a <template> loads nothing until then).
+                 data-kind="phone" or "web" picks the frame. -->
+            <template class="work-card__screens">
+              <img data-kind="web" src="assets/img/work/full/purpledrill-1.jpg" alt="Blue Team live progress dashboard with incident charts and a yearly timeline" width="1600" height="1407">
+              <img data-kind="web" src="assets/img/work/full/purpledrill-2.jpg" alt="Threat Box screen with warning and analyzed boxes" width="1600" height="1407">
+            </template>
+          </article>
+        </li>
+
+        <!-- 02 · AI Tattoo -->
+        <li class="work-card" data-reveal style="--d:1; --pc: #76ABAF">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="AI Tattoo app: onboarding, the tattoo feed and the idea form">
+              <div class="cover__stage">
+                <img class="cover__phone cover__phone--l" src="assets/img/work/web/ai-tattoo-1.jpg" alt="" width="420" height="911" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--c" src="assets/img/work/web/ai-tattoo-2.jpg" alt="" width="420" height="911" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--r" src="assets/img/work/web/ai-tattoo-4.jpg" alt="" width="420" height="911" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">AI Tattoo</h3>
+                <p class="work-card__cat">AI tattoo generator · Mobile app</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #76ABAF"></i><i style="--c: #F2F2F2"></i><i style="--c: #1C1C1C"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View all AI Tattoo screens"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <template class="work-card__screens">
+              <img data-kind="phone" src="assets/img/work/full/ai-tattoo-1.jpg" alt="Onboarding: turn your ideas into stunning tattoos" width="393" height="852">
+              <img data-kind="phone" src="assets/img/work/full/ai-tattoo-2.jpg" alt="Feed of AI-generated tattoo designs" width="393" height="852">
+              <img data-kind="phone" src="assets/img/work/full/ai-tattoo-4.jpg" alt="Idea form with style, body placement and colour options" width="393" height="852">
+              <img data-kind="phone" src="assets/img/work/full/ai-tattoo-3.jpg" alt="Profile with creations, support and notification settings" width="393" height="852">
+            </template>
+          </article>
+        </li>
+
+        <!-- 03 · WaveMix -->
+        <li class="work-card" data-reveal style="--pc: #D9C2F0">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="WaveMix app: the splash screen, the sound library and the mixer">
+              <div class="cover__stage">
+                <img class="cover__phone cover__phone--l" src="assets/img/work/web/wavemix-1.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--c" src="assets/img/work/web/wavemix-2.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--r" src="assets/img/work/web/wavemix-3.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">WaveMix</h3>
+                <p class="work-card__cat">Sleep sounds · Mobile app</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #EBDBF6"></i><i style="--c: #80788D"></i><i style="--c: #16151A"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View all WaveMix screens"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <template class="work-card__screens">
+              <img data-kind="phone" src="assets/img/work/full/wavemix-1.jpg" alt="Splash screen with the moon and sound wave icon" width="739" height="1600">
+              <img data-kind="phone" src="assets/img/work/full/wavemix-2.jpg" alt="Sound library with categories such as water and nature" width="739" height="1600">
+              <img data-kind="phone" src="assets/img/work/full/wavemix-3.jpg" alt="Mixer with four sounds, volume sliders and a sleep timer" width="739" height="1600">
+            </template>
+          </article>
+        </li>
+
+        <!-- 04 · EasyRes -->
+        <li class="work-card" data-reveal style="--d:1; --pc: #FF9416">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="EasyRes website: a venue page with the booking bar">
+              <div class="cover__stage">
+                <div class="cover__window cover__window--solo"><img src="assets/img/work/web/easyres-1.jpg" alt="" width="1062" height="667" loading="lazy" decoding="async"></div>
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">EasyRes</h3>
+                <p class="work-card__cat">Reservations · Web design</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #FF9416"></i><i style="--c: #3F8CFF"></i><i style="--c: #0E0E0E"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View the EasyRes screen"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <template class="work-card__screens">
+              <img data-kind="web" src="assets/img/work/full/easyres-1.jpg" alt="Venue page for Kalt İzmir with details and the date, time and guest booking bar" width="1062" height="667">
+            </template>
+          </article>
+        </li>
+
+        <!-- 05 · Pier Code -->
+        <li class="work-card" data-reveal style="--pc: #9C4F96">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="Pier Code app: the home screen, a venue's events and its reviews">
+              <div class="cover__stage">
+                <img class="cover__phone cover__phone--l" src="assets/img/work/web/pier-code-1.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--c" src="assets/img/work/web/pier-code-2.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--r" src="assets/img/work/web/pier-code-3.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">Pier Code</h3>
+                <p class="work-card__cat">Nightlife · Mobile app</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #E7C65F"></i><i style="--c: #9C4F96"></i><i style="--c: #1A1624"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View all Pier Code screens"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <template class="work-card__screens">
+              <img data-kind="phone" src="assets/img/work/full/pier-code-1.jpg" alt="Home with categories and the busiest venue nearby" width="780" height="1688">
+              <img data-kind="phone" src="assets/img/work/full/pier-code-2.jpg" alt="Venue page with its upcoming events" width="780" height="1688">
+              <img data-kind="phone" src="assets/img/work/full/pier-code-3.jpg" alt="Venue page with guest reviews" width="780" height="1688">
+            </template>
+          </article>
+        </li>
+
+        <!-- 06 · Tiny World -->
+        <li class="work-card" data-reveal style="--d:1; --pc: #FF8901">
+          <article class="work-card__body">
+            <div class="work-card__cover" role="img" aria-label="Tiny World app: onboarding, popular places and a tiny house's detail page">
+              <div class="cover__stage">
+                <img class="cover__phone cover__phone--l" src="assets/img/work/web/tiny-house-1.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--c" src="assets/img/work/web/tiny-house-2.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+                <img class="cover__phone cover__phone--r" src="assets/img/work/web/tiny-house-3.jpg" alt="" width="420" height="909" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="work-card__meta">
+              <div>
+                <h3 class="work-card__title">Tiny World</h3>
+                <p class="work-card__cat">Tiny house booking · Mobile app</p>
+              </div>
+              <span class="work-card__palette" aria-hidden="true"><i style="--c: #FF8901"></i><i style="--c: #FCFF65"></i><i style="--c: #161616"></i></span>
+              <button class="work-card__go" type="button" data-gallery-open aria-label="View all Tiny World screens"><svg aria-hidden="true"><use href="#i-expand"/></svg></button>
+            </div>
+            <template class="work-card__screens">
+              <img data-kind="phone" src="assets/img/work/full/tiny-house-1.jpg" alt="Onboarding: find your favorite place for a tiny house" width="780" height="1688">
+              <img data-kind="phone" src="assets/img/work/full/tiny-house-2.jpg" alt="Home with a search bar and popular places" width="780" height="1688">
+              <img data-kind="phone" src="assets/img/work/full/tiny-house-3.jpg" alt="Tiny house detail page with rating, price and booking" width="780" height="1688">
+            </template>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ Services & packages ============ -->
+    <section class="section container" id="services" aria-labelledby="services-title">
+      <header class="section-head">
+        <div>
+          <p class="eyebrow">Services &amp; packages</p>
+          <h2 id="services-title">Clear scope. Fixed price. <span>No surprises.</span></h2>
+        </div>
+        <div class="section-head__side">
+          <p class="section-head__aside">Pick the closest starting point and share a few details. You’ll get a fixed, itemized quote within two working days.</p>
+        </div>
+      </header>
+
+      <div class="services-grid">
+        <!-- Brand identity -->
+        <article class="card package" data-reveal>
+          <div class="package__visual" aria-hidden="true">
+            <svg viewBox="0 0 320 180" focusable="false">
+              <rect x="20.5" y="20.5" width="129" height="139" rx="12" class="f-surface s-line hair"/>
+              <g class="f-none s-line hair dash"><circle cx="85" cy="82" r="38"/><path d="M85 34v96M37 82h96"/></g>
+              <path d="M62 86a23 23 0 0 1 46 0z" class="f-accent mi mi-rise"/>
+              <g class="f-none s-ink" stroke-linecap="round">
+                <path d="M60 97q6.25-4.5 12.5 0t12.5 0 12.5 0 12.5 0" stroke-width="4"/>
+                <path d="M66 107q4.75-3.5 9.5 0t9.5 0 9.5 0 9.5 0" stroke-width="4"/>
+              </g>
+              <text x="85" y="144" font-size="10" font-weight="600" letter-spacing="3" text-anchor="middle" class="f-ink">NORA</text>
+              <rect x="166" y="20" width="30" height="30" rx="8" class="f-accent mi mi-hop" style="--k:0"/>
+              <rect x="200.5" y="20" width="30" height="30" rx="8" class="f-ink mi mi-hop" style="--k:1"/>
+              <rect x="235" y="20" width="30" height="30" rx="8" class="f-raised mi mi-hop" style="--k:2"/>
+              <rect x="270" y="20.5" width="29" height="29" rx="8" class="f-surface s-line hair mi mi-hop" style="--k:3"/>
+              <text x="164" y="105" font-size="44" font-weight="500" letter-spacing="-1.5" class="f-ink">Aa</text>
+              <g font-size="8" class="f-mute"><text x="234" y="80">Poppins</text><text x="234" y="92">Display 48</text><text x="234" y="104">Body 16</text></g>
+              <rect x="166" y="122" width="134" height="38" rx="7" class="f-ink"/>
+              <path d="M179 147a9 9 0 0 1 18 0z" class="f-accent mi mi-rise-sm"/>
+              <rect x="208" y="134" width="52" height="4" rx="2" class="f-bg"/>
+              <rect x="208" y="142" width="34" height="3" rx="1.5" class="f-bg" opacity=".55"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="package__title">Brand identity</h3>
+            <p class="package__for">For new ventures and brands ready to look established from day one.</p>
+          </div>
+          <ul class="package__list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Discovery workshop</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Logo suite &amp; brand mark</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Color &amp; typography system</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Brand guidelines &amp; templates</li>
+          </ul>
+          <div class="package__foot">
+            <span class="package__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Timeline <strong>3–5 weeks</strong></span>
+            <a class="btn btn--secondary btn--sm" href="#contact" data-prefill="Brand identity">Get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Website (featured) -->
+        <article class="card package package--featured" data-reveal style="--d:1">
+          <span class="package__beam" aria-hidden="true"></span>
+          <div class="package__visual" aria-hidden="true">
+            <svg viewBox="0 0 320 180" focusable="false">
+              <g transform="translate(16 16)">
+                <rect x=".5" y=".5" width="231" height="155" rx="10" class="f-surface s-line hair"/>
+                <path d="M1 18.5h230" class="s-line hair"/>
+                <g class="f-raised"><circle cx="11" cy="9.5" r="3"/><circle cx="20" cy="9.5" r="3"/><circle cx="29" cy="9.5" r="3"/></g>
+                <rect x="80" y="5" width="72" height="9" rx="4.5" class="f-bg2"/>
+                <rect x="12" y="28" width="10" height="10" rx="3" class="f-accent"/>
+                <g class="f-mute"><rect x="122" y="31" width="18" height="4" rx="2"/><rect x="146" y="31" width="18" height="4" rx="2"/><rect x="170" y="31" width="18" height="4" rx="2"/></g>
+                <rect x="198" y="27" width="24" height="12" rx="6" class="f-ink"/>
+                <rect x="12" y="54" width="98" height="9" rx="2" class="f-ink"/>
+                <rect x="12" y="67" width="74" height="9" rx="2" class="f-ink"/>
+                <rect x="12" y="84" width="90" height="4" rx="2" class="f-mute"/>
+                <rect x="12" y="92" width="66" height="4" rx="2" class="f-mute"/>
+                <rect x="12" y="104" width="40" height="13" rx="6.5" class="f-accent mi mi-press"/>
+                <rect x="56.5" y="104.5" width="35" height="12" rx="6" class="f-none s-strong hair"/>
+                <rect x="124" y="50" width="98" height="70" rx="8" class="f-accent-soft"/>
+                <circle cx="158" cy="80" r="15" class="f-accent mi mi-orb"/>
+                <path d="M124 112l26-22 20 16 14-10 38 28v-4H124z" class="f-raised" opacity=".9"/>
+                <rect x="12" y="130" width="66" height="16" rx="4" class="f-bg2"/>
+                <rect x="84" y="130" width="66" height="16" rx="4" class="f-bg2"/>
+                <rect x="156" y="130" width="66" height="16" rx="4" class="f-bg2"/>
+              </g>
+              <g transform="translate(224 42)" class="mi mi-lift">
+                <rect x=".5" y=".5" width="79" height="127" rx="12" class="f-surface s-strong hair"/>
+                <rect x="29" y="6" width="22" height="4" rx="2" class="f-line"/>
+                <rect x="9" y="18" width="8" height="8" rx="2.5" class="f-accent"/>
+                <g class="f-mute"><rect x="56" y="20" width="14" height="1.6" rx=".8"/><rect x="56" y="23.4" width="14" height="1.6" rx=".8"/></g>
+                <rect x="9" y="36" width="56" height="6" rx="2" class="f-ink"/>
+                <rect x="9" y="46" width="40" height="6" rx="2" class="f-ink"/>
+                <rect x="9" y="58" width="58" height="3" rx="1.5" class="f-mute"/>
+                <rect x="9" y="70" width="62" height="32" rx="6" class="f-accent-soft"/>
+                <circle cx="30" cy="86" r="8" class="f-accent"/>
+                <rect x="9" y="109" width="62" height="11" rx="5.5" class="f-accent"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <div class="package__title-row">
+              <h3 class="package__title">Website</h3>
+              <span class="package__flag"><svg aria-hidden="true"><use href="#i-star"/></svg>Most requested</span>
+            </div>
+            <p class="package__for">Marketing sites and landing pages that turn visitors into enquiries.</p>
+          </div>
+          <ul class="package__list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Content &amp; sitemap planning</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Responsive UI for every screen</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Interactive prototype</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Figma handoff or Framer / Webflow build</li>
+          </ul>
+          <div class="package__foot">
+            <span class="package__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Timeline <strong>3–6 weeks</strong></span>
+            <a class="btn btn--primary btn--sm" href="#contact" data-prefill="Website">Get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+
+        <!-- Product design -->
+        <article class="card package" data-reveal style="--d:2">
+          <div class="package__visual" aria-hidden="true">
+            <svg viewBox="0 0 320 180" focusable="false">
+              <g transform="translate(22 14)">
+                <rect x=".5" y=".5" width="91" height="151" rx="14" class="f-surface s-strong hair"/>
+                <rect x="34" y="7" width="24" height="4" rx="2" class="f-line"/>
+                <text x="10" y="30" font-size="7" class="f-mute">This week</text>
+                <text x="10" y="46" font-size="13" font-weight="500" class="f-ink">$8,240</text>
+                <path d="M10 92L24 84 38 87 52 74 66 77 82 62V98H10Z" class="f-accent-soft"/>
+                <path d="M10 92L24 84 38 87 52 74 66 77 82 62" pathLength="1" class="f-none s-accent mi-draw" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+                <circle cx="82" cy="62" r="3" class="f-surface s-accent" stroke-width="1.5"/>
+                <circle cx="16" cy="114" r="6" class="f-raised"/><rect x="27" y="110" width="38" height="4" rx="2" class="f-ink"/><rect x="27" y="117" width="22" height="3" rx="1.5" class="f-mute"/>
+                <circle cx="16" cy="134" r="6" class="f-raised"/><rect x="27" y="130" width="30" height="4" rx="2" class="f-ink"/><rect x="27" y="137" width="26" height="3" rx="1.5" class="f-mute"/>
+              </g>
+              <text x="132" y="20" font-size="7" class="f-mute">User flow</text>
+              <g class="f-none s-mute hair dash"><path d="M172 44h22M236 44h22"/></g>
+              <g class="f-mute"><path d="M194 44l-4-2.5v5z"/><path d="M258 44l-4-2.5v5z"/></g>
+              <rect x="132.5" y="28.5" width="39" height="31" rx="6" class="f-surface s-line hair"/>
+              <rect x="196" y="28" width="40" height="32" rx="6" class="f-surface s-accent" stroke-width="1.5"/>
+              <rect x="260.5" y="28.5" width="39" height="31" rx="6" class="f-surface s-line hair"/>
+              <g class="f-mute"><rect x="139" y="36" width="20" height="3" rx="1.5"/><rect x="139" y="43" width="26" height="3" rx="1.5"/><rect x="139" y="50" width="14" height="3" rx="1.5"/></g>
+              <g class="f-mute"><rect x="203" y="36" width="24" height="3" rx="1.5"/><rect x="203" y="43" width="18" height="3" rx="1.5"/></g>
+              <rect x="203" y="50" width="26" height="4" rx="2" class="f-accent"/>
+              <circle cx="280" cy="44" r="8" class="f-accent-soft"/><path d="M276.5 44l2.5 2.5 4.5-5" class="f-none s-accent" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="132" y="82" font-size="7" class="f-mute">Components</text>
+              <rect x="128.5" y="88.5" width="41" height="25" rx="11" class="f-none s-accent dash" stroke-width="1"/>
+              <rect x="132" y="92" width="34" height="18" rx="9" class="f-accent"/><circle cx="157" cy="101" r="6.5" class="f-surface mi mi-flick"/>
+              <rect x="178" y="93" width="16" height="16" rx="4.5" class="f-ink"/><path d="M182 101l3 3 5.5-6" class="f-none s-bg" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="213" cy="101" r="8" class="f-none s-ink" stroke-width="1.3"/><circle cx="213" cy="101" r="3.5" class="f-ink"/>
+              <path d="M232 101h68" class="s-raised" stroke-width="3" stroke-linecap="round"/><path d="M232 101h36" class="s-accent mi mi-grow" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="101" r="6" class="f-surface s-accent mi mi-slide" stroke-width="2"/>
+              <rect x="132" y="126" width="80" height="24" rx="12" class="f-ink"/>
+              <text x="172" y="141.5" font-size="9" font-weight="500" text-anchor="middle" class="f-bg">Continue</text>
+              <rect x="220.75" y="126.75" width="78.5" height="22.5" rx="6" class="f-surface s-accent" stroke-width="1.5"/>
+              <text x="229" y="141" font-size="8" class="f-mute">Email</text>
+              <rect x="252" y="132" width="1.2" height="11" class="f-accent mi-caret"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="package__title">Product design</h3>
+            <p class="package__for">Apps, SaaS platforms and dashboards your users actually enjoy.</p>
+          </div>
+          <ul class="package__list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>UX audit or research sprint</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>User flows &amp; wireframes</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>High-fidelity UI &amp; prototype</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg>Component library &amp; dev handoff</li>
+          </ul>
+          <div class="package__foot">
+            <span class="package__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Timeline <strong>6–12 weeks</strong></span>
+            <a class="btn btn--secondary btn--sm" href="#contact" data-prefill="Product design">Get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Included in every project. These are your terms (confirmed): update them here if the way you work changes. -->
+      <!-- Each item: a big value, a short label, and the full sentence that opens on hover / tap -->
+      <div class="card assurances" data-reveal>
+        <p class="card__title">Included in every project</p>
+        <ul class="assurances__list">
+          <li class="assurance" tabindex="0">
+            <strong class="assurance__value">Fixed</strong>
+            <span class="assurance__label">price, itemized up front</span>
+            <span class="assurance__more">You know the full cost before we start. No hourly surprises.</span>
+          </li>
+          <li class="assurance" tabindex="0">
+            <strong class="assurance__value">40<i>/</i>30<i>/</i>30</strong>
+            <span class="assurance__label">milestone payments</span>
+            <span class="assurance__more">40% to start, 30% at design sign-off, 30% on delivery.</span>
+          </li>
+          <li class="assurance" tabindex="0">
+            <strong class="assurance__value">2 rounds</strong>
+            <span class="assurance__label">of revisions per phase</span>
+            <span class="assurance__more">Two feedback rounds in every phase, until it feels right.</span>
+          </li>
+          <li class="assurance" tabindex="0">
+            <strong class="assurance__value">100%</strong>
+            <span class="assurance__label">your files &amp; rights</span>
+            <span class="assurance__more">All source files and full ownership once the project is paid.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Low-commitment next step. The avatar uses the logo mark; the green dot means "available". -->
+      <div class="card cta-band" data-reveal style="--d:1">
+        <span class="cta-band__avatar" aria-hidden="true"><svg viewBox="-0.5 3 94 94"><use href="#logo-word" width="332" height="97"/></svg></span>
+        <div class="cta-band__text">
+          <h3>Not sure which one fits?</h3>
+          <p>Book a free 20-minute intro call. No strings attached.</p>
+        </div>
+        <a class="btn btn--secondary" href="#contact" data-prefill="Not sure yet" data-prefill-message="Hi Özkan, I’d like to book a free 20-minute intro call. A bit about my project: ">Book a free call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <p class="services-more">Need a design system or ongoing support? <a href="#contact" data-prefill="Design system">Let’s talk <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="card about-intro" data-reveal>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Hi, I’m Özkan.</h2>
+          <p class="about-intro__lead">An independent UI/UX and visual designer in İzmir, Türkiye, working with clients across Europe, the Middle East and North America.</p>
+          <p>For more than six years I’ve designed mobile apps, SaaS dashboards, design systems and brand identities. My graphic design background means I care about typography and detail; my product work means I care even more about whether it works.</p>
+          <ul class="pills">
+            <li class="pill">İzmir, TR · GMT+3</li>
+            <li class="pill">Remote, worldwide</li>
+            <li class="pill">English · Türkçe</li>
+          </ul>
+        </div>
+
+        <!-- PLACEHOLDER: replace the numbers, the projects per year (--v, data-tip and the hidden text)
+             and the clients per region (data-count) with your real ones.
+             Bar heights are relative to --max on the list: set it to your biggest yearly count. -->
+        <div class="card numbers" data-reveal data-stats style="--d:1">
+          <p class="card__title">In numbers</p>
+
+          <div class="stat-row">
+            <p class="stat"><strong><span class="stat__num" data-count-to="6">6</span>+</strong><span class="stat__label">Years of experience</span></p>
+            <div class="timeline" aria-hidden="true">
+              <div class="timeline__track"><span class="timeline__fill"></span></div>
+              <ol class="timeline__ticks">
+                <li style="--n:0"></li><li style="--n:1"></li><li style="--n:2"></li><li style="--n:3"></li>
+                <li style="--n:4"></li><li style="--n:5"></li><li style="--n:6"></li><li style="--n:7"></li>
+              </ol>
+              <div class="chart-axis"><span>2019</span><span>Now</span></div>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <p class="stat"><strong><span class="stat__num" data-count-to="50">50</span>+</strong><span class="stat__label">Projects delivered</span></p>
+            <div class="bars">
+              <ul class="bars__list" style="--max:9" aria-label="Projects per year">
+                <li style="--v:3;--n:0" data-tip="2019 · 3"><span class="visually-hidden">2019: 3 projects</span></li>
+                <li style="--v:4;--n:1" data-tip="2020 · 4"><span class="visually-hidden">2020: 4 projects</span></li>
+                <li style="--v:5;--n:2" data-tip="2021 · 5"><span class="visually-hidden">2021: 5 projects</span></li>
+                <li style="--v:7;--n:3" data-tip="2022 · 7"><span class="visually-hidden">2022: 7 projects</span></li>
+                <li style="--v:8;--n:4" data-tip="2023 · 8"><span class="visually-hidden">2023: 8 projects</span></li>
+                <li style="--v:9;--n:5" data-tip="2024 · 9"><span class="visually-hidden">2024: 9 projects</span></li>
+                <li style="--v:9;--n:6" data-tip="2025 · 9"><span class="visually-hidden">2025: 9 projects</span></li>
+                <li style="--v:7;--n:7" data-tip="2026 · 7"><span class="visually-hidden">2026: 7 projects</span></li>
+              </ul>
+              <div class="chart-axis" aria-hidden="true"><span>2019</span><span>2026</span></div>
+            </div>
+          </div>
+
+          <div class="stat-row">
+            <p class="stat"><strong><span class="stat__num" data-count-to="100">100</span>+</strong><span class="stat__label">Happy clients</span></p>
+            <div class="clients">
+              <div class="clients__dots" data-dots aria-hidden="true"></div>
+              <ul class="clients__legend" aria-label="Clients by region">
+                <li><button type="button" data-region="tr" data-count="40"><i aria-hidden="true"></i>Türkiye <b>40</b></button></li>
+                <li><button type="button" data-region="eu" data-count="33"><i aria-hidden="true"></i>Europe <b>33</b></button></li>
+                <li><button type="button" data-region="me" data-count="15"><i aria-hidden="true"></i>Middle East <b>15</b></button></li>
+                <li><button type="button" data-region="na" data-count="12"><i aria-hidden="true"></i>N. America <b>12</b></button></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Toolkit: logos are single-colour until hover/tap, then switch to brand colours (--brand);
+             --tint colours the tile. Figma, Framer, Claude and ChatGPT (OpenAI) logos come from Simple Icons. -->
+        <div class="card toolkit" data-reveal style="--d:2">
+          <div class="toolkit__head">
+            <p class="card__title">Toolkit</p>
+            <p class="toolkit__hint">Hover or tap a tool to see what I use it for.</p>
+          </div>
+          <ul class="tools">
+            <li class="tool" tabindex="0" style="--tint:#A259FF">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 38 57" class="sep">
+                <path class="b" style="--brand:#1ABCFE" d="M19 28.5a9.5 9.5 0 1 1 19 0 9.5 9.5 0 0 1-19 0z"/>
+                <path class="b" style="--brand:#0ACF83" d="M0 47.5A9.5 9.5 0 0 1 9.5 38H19v9.5a9.5 9.5 0 1 1-19 0z"/>
+                <path class="b" style="--brand:#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z"/>
+                <path class="b" style="--brand:#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/>
+                <path class="b" style="--brand:#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/>
+              </svg></span>
+              <span class="tool__name">Figma</span>
+              <span class="tool__use">UI, prototyping &amp; design systems</span>
+            </li>
+            <li class="tool" tabindex="0" style="--tint:#0055FF">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="b" style="--brand:#0055FF" d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/></svg></span>
+              <span class="tool__name">Framer</span>
+              <span class="tool__use">Interactive sites &amp; landing pages</span>
+            </li>
+            <li class="tool" tabindex="0" style="--tint:#D97757">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="b" style="--brand:#D97757" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg></span>
+              <span class="tool__name">Claude</span>
+              <span class="tool__use">UX writing, research synthesis &amp; prototype code</span>
+            </li>
+            <!-- ChatGPT: the OpenAI mark turns white on hover (its real colours are black and white); the green tint is ChatGPT's -->
+            <li class="tool" tabindex="0" style="--tint:#10A37F">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="b" style="--brand:#FFFFFF" d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg></span>
+              <span class="tool__name">ChatGPT</span>
+              <span class="tool__use">Ideation, content drafts &amp; quick explorations</span>
+            </li>
+            <li class="tool" tabindex="0" style="--tint:#FF9A00">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="b" style="--brand:#330000" width="24" height="24" rx="5"/><text class="b2" style="--brand:#FF9A00" x="12" y="16.2" font-size="11" font-weight="600" text-anchor="middle">Ai</text></svg></span>
+              <span class="tool__name">Illustrator</span>
+              <span class="tool__use">Logos, icons &amp; illustration</span>
+            </li>
+            <li class="tool" tabindex="0" style="--tint:#31A8FF">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="b" style="--brand:#001E36" width="24" height="24" rx="5"/><text class="b2" style="--brand:#31A8FF" x="12" y="16.2" font-size="11" font-weight="600" text-anchor="middle">Ps</text></svg></span>
+              <span class="tool__name">Photoshop</span>
+              <span class="tool__use">Image editing &amp; mockups</span>
+            </li>
+            <li class="tool" tabindex="0" style="--tint:#9999FF">
+              <span class="tool__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="b" style="--brand:#00005B" width="24" height="24" rx="5"/><text class="b2" style="--brand:#9999FF" x="12" y="16.2" font-size="11" font-weight="600" text-anchor="middle">Ae</text></svg></span>
+              <span class="tool__name">After Effects</span>
+              <span class="tool__use">Motion &amp; UI animation</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section container contact" id="contact" aria-labelledby="contact-title">
+      <div class="card contact-card" data-reveal>
+        <div>
+          <p class="eyebrow">Start a project</p>
+          <!-- data-split: main.js wraps each word so the headline can rise in word by word -->
+          <h2 class="contact__title" id="contact-title" data-split>Let’s work together.</h2>
+          <p class="contact__text">Tell me a little about your project. You’ll get a reply within one working day and a clear, itemized quote within two.</p>
+
+          <div class="contact__email-row">
+            <a class="contact__email" href="mailto:ozziedesignstudio@hotmail.com">ozziedesignstudio@hotmail.com</a>
+            <button class="copy-btn" type="button" data-copy="ozziedesignstudio@hotmail.com">
+              <svg aria-hidden="true"><use href="#i-copy"/></svg><span data-copy-label>Copy</span>
+            </button>
+          </div>
+
+          <!-- Profile links (the footer has the same four links; change both together).
+               --brand is the hover fill. Dribbble's pink is a touch deeper than the logo pink so white text stays readable. -->
+          <p class="socials__title">Find me on</p>
+          <ul class="socials">
+            <li><a class="social" href="https://www.linkedin.com/in/%C3%B6zkan-akk%C4%B1n-686118241/" target="_blank" rel="noopener" style="--brand:#0A66C2">
+              <span class="social__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
+              <span class="social__text"><span class="social__name">LinkedIn</span><span class="social__sub">Experience</span></span>
+              <svg class="social__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a></li>
+            <li><a class="social" href="https://www.behance.net/zkanakkn" target="_blank" rel="noopener" style="--brand:#1769FF">
+              <span class="social__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"/></svg></span>
+              <span class="social__text"><span class="social__name">Behance</span><span class="social__sub">Case studies</span></span>
+              <svg class="social__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a></li>
+            <li><a class="social" href="https://dribbble.com/ozkanakkin" target="_blank" rel="noopener" style="--brand:#D4306E">
+              <span class="social__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z"/></svg></span>
+              <span class="social__text"><span class="social__name">Dribbble</span><span class="social__sub">Shots &amp; ideas</span></span>
+              <svg class="social__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a></li>
+            <li><a class="social social--ig" href="https://www.instagram.com/ozkanakkin/" target="_blank" rel="noopener" style="--brand:#D6249F">
+              <span class="social__logo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span>
+              <span class="social__text"><span class="social__name">Instagram</span><span class="social__sub">Process</span></span>
+              <svg class="social__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a></li>
+          </ul>
+        </div>
+
+        <!-- FORM: sends through Formspree (form xvkrqrgk); requests go to the Formspree account's email. See README. -->
+        <form class="quote-form" action="https://formspree.io/f/xvkrqrgk" method="POST" data-quote-form>
+          <input type="hidden" name="_subject" value="New project inquiry · Ozzie">
+          <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+
+          <!-- Fills up as the form is filled in (name, email, service, budget, message). main.js shows it. -->
+          <div class="form-progress" data-form-progress aria-hidden="true" hidden>
+            <span class="form-progress__track"><span class="form-progress__fill"></span></span>
+            <span class="form-progress__count" data-progress-count>0/5</span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Jane Cooper">
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com">
+            </div>
+          </div>
+
+          <fieldset class="choices">
+            <legend>What do you need? <span class="field__opt">Select all that apply</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="services" value="Brand identity"><span>Brand identity</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Website"><span>Website</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Product design"><span>Product design</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Design system"><span>Design system</span></label>
+              <label class="chip"><input type="checkbox" name="services" value="Not sure yet"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="choices">
+            <legend>Budget <span class="field__opt">USD</span></legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="budget" value="Under $3k"><span>Under $3k</span></label>
+              <label class="chip"><input type="radio" name="budget" value="$3k–6k"><span>$3k – 6k</span></label>
+              <label class="chip"><input type="radio" name="budget" value="$6k–12k"><span>$6k – 12k</span></label>
+              <label class="chip"><input type="radio" name="budget" value="$12k–25k"><span>$12k – 25k</span></label>
+              <label class="chip"><input type="radio" name="budget" value="$25k+"><span>$25k+</span></label>
+              <label class="chip"><input type="radio" name="budget" value="Not sure"><span>Not sure</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="f-message">Tell me about the project</label>
+            <textarea id="f-message" name="message" rows="5" required placeholder="What are you building, who is it for and when do you need it?"></textarea>
+          </div>
+
+          <div class="quote-form__foot">
+            <button class="btn btn--primary quote-form__send" type="submit" data-submit><span data-submit-label>Send request</span> <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+            <p class="quote-form__note">Replies within 1 working day</p>
+          </div>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer container">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="#top" aria-label="Ozzie, back to top">
+          <svg class="logo" viewBox="0 0 332 97" aria-hidden="true" focusable="false"><use href="#logo-word"/></svg>
+        </a>
+        <p class="site-footer__copy">© <span data-year>2026</span> Ozzie · UI/UX &amp; Visual Designer</p>
+      </div>
+      <!-- Same profile links as the contact section -->
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/%C3%B6zkan-akk%C4%B1n-686118241/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.behance.net/zkanakkn" target="_blank" rel="noopener">Behance</a></li>
+        <li><a href="https://dribbble.com/ozkanakkin" target="_blank" rel="noopener">Dribbble</a></li>
+        <li><a href="https://www.instagram.com/ozkanakkin/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="#top">Back to top <svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Project gallery: opens when a project card is clicked. main.js fills it from the card's
+       <template class="work-card__screens">. Esc, the × or a click on the empty area closes it. -->
+  <dialog class="gallery" data-gallery aria-labelledby="gallery-title">
+    <div class="gallery__bar">
+      <div class="gallery__info">
+        <h2 class="gallery__title" id="gallery-title" data-gallery-title>Project</h2>
+        <p class="gallery__cat" data-gallery-cat></p>
+      </div>
+      <button class="gallery__close" type="button" data-gallery-close aria-label="Close the gallery"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="gallery__track" data-gallery-track tabindex="0" aria-label="Screens"></div>
+    <div class="gallery__nav" data-gallery-nav>
+      <button class="gallery__step gallery__step--prev" type="button" data-gallery-step="-1" aria-label="Previous screen"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+      <span class="gallery__count" data-gallery-count aria-live="polite"></span>
+      <button class="gallery__step" type="button" data-gallery-step="1" aria-label="Next screen"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
