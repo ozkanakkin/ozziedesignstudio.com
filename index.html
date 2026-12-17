@@ -158,15 +158,15 @@
            portrait; on hover (tap on phones) the circle opens to the whole photo and the frame is
            "selected" like in Figma. Tags and Özkan's cursor float around it (see README).
            Photo settings on the <img>:
-           · --focus: which part of the photo stays in view in the full frame (x% y%; 50% 100% keeps the shoes).
+           · --focus: which part of the photo stays in view in the full frame (x% y%). The photo is already 4:5, so 50% 50%.
            · --face-x / --face-y / --face-zoom: move and zoom the photo so the face sits in the circle.
              Change these if you swap the photo. -->
       <div class="hero__visual" data-photo>
         <span class="photo-label" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M3.5 1v10M8.5 1v10M1 3.5h10M1 8.5h10"/></svg>Özkan</span>
         <figure class="hero__photo">
           <div class="hero__photo-disc">
-            <img src="assets/img/ozzie-photo.jpeg" alt="Portrait of Özkan" width="1170" height="1560"
-                 style="--focus: 50% 100%; --face-x: -7%; --face-y: 19%; --face-zoom: 1.45"
+            <img src="assets/img/ozkan-portrait.jpg" alt="Portrait of Özkan" width="1003" height="1254"
+                 style="--focus: 50% 50%; --face-x: 0%; --face-y: 0.7%; --face-zoom: 0.85"
                  fetchpriority="high" decoding="async" onerror="this.remove()">
           </div>
           <svg class="hero__pen" viewBox="0 0 100 125" aria-hidden="true" focusable="false">
