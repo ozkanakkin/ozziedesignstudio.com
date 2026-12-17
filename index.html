@@ -64,6 +64,7 @@
     <symbol id="i-brand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><circle cx="9" cy="9" r="5.75"/><rect x="11.25" y="11.25" width="9.5" height="9.5" rx="2.25"/></g></symbol>
     <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><rect x="2.75" y="4.25" width="18.5" height="15.5" rx="2.75"/><path d="M2.75 9h18.5"/></g><g fill="currentColor"><circle cx="5.9" cy="6.65" r=".95"/><circle cx="8.65" cy="6.65" r=".95"/></g></symbol>
     <symbol id="i-product" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6.25" y="2.75" width="11.5" height="18.5" rx="3"/><path d="M10.5 18h3"/></g></symbol>
+    <symbol id="i-marketing" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.75 10.25v3.5c0 .83.67 1.5 1.5 1.5H7.5l7.25 4V4.75L7.5 8.75H5.25c-.83 0-1.5.67-1.5 1.5z"/><path d="M8 15.5l1.1 4.25M18.25 9.25a3.5 3.5 0 0 1 0 5.5"/></g></symbol>
     <symbol id="i-clock" viewBox="0 0 16 16"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.25"/><path d="M8 4.75V8l2.25 1.5"/></g></symbol>
     <symbol id="i-expand" viewBox="0 0 16 16"><path d="M9.5 2.75h3.75V6.5M6.5 13.25H2.75V9.5M13.25 2.75L9 7M2.75 13.25L7 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-close" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
@@ -468,7 +469,7 @@
           </ul>
           <div class="package__foot">
             <span class="package__time"><svg aria-hidden="true"><use href="#i-clock"/></svg>Timeline <strong>3–6 weeks</strong></span>
-            <a class="btn btn--primary btn--sm" href="#contact" data-prefill="Website">Get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--primary btn--sm" href="#contact" data-prefill="Website design">Get my quote <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
 
@@ -562,9 +563,9 @@
           <h3>Not sure which one fits?</h3>
           <p>Book a free 20-minute intro call. No strings attached.</p>
         </div>
-        <a class="btn btn--secondary" href="#contact" data-prefill="Not sure yet" data-prefill-message="Hi Özkan, I’d like to book a free 20-minute intro call. A bit about my project: ">Book a free call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--secondary" href="#contact" data-prefill-message="Hi Özkan, I’d like to book a free 20-minute intro call. A bit about my project: ">Book a free call <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-      <p class="services-more">Need a design system or ongoing support? <a href="#contact" data-prefill="Design system">Let’s talk <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      <p class="services-more">Need a design system or ongoing support? <a href="#contact" data-prefill="Product design">Let’s talk <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
     </section>
 
     <!-- ============ About ============ -->
@@ -753,12 +754,36 @@
 
           <fieldset class="choices">
             <legend>What do you need? <span class="field__opt">Select all that apply</span></legend>
-            <div class="chips">
-              <label class="chip"><input type="checkbox" name="services" value="Brand identity"><span>Brand identity</span></label>
-              <label class="chip"><input type="checkbox" name="services" value="Website"><span>Website</span></label>
-              <label class="chip"><input type="checkbox" name="services" value="Product design"><span>Product design</span></label>
-              <label class="chip"><input type="checkbox" name="services" value="Design system"><span>Design system</span></label>
-              <label class="chip"><input type="checkbox" name="services" value="Not sure yet"><span>Not sure yet</span></label>
+            <!-- Service cards: the value is what the email shows. Package buttons pick one by its value (data-prefill). -->
+            <div class="picks">
+              <label class="pick">
+                <input type="checkbox" name="services" value="Brand identity">
+                <span class="pick__box">
+                  <span class="pick__icon" aria-hidden="true"><svg><use href="#i-brand"/></svg></span>
+                  <span class="pick__text"><span class="pick__title">Brand identity</span><span class="pick__desc">Logo, guidelines &amp; visual language</span></span>
+                </span>
+              </label>
+              <label class="pick">
+                <input type="checkbox" name="services" value="Website design">
+                <span class="pick__box">
+                  <span class="pick__icon" aria-hidden="true"><svg><use href="#i-web"/></svg></span>
+                  <span class="pick__text"><span class="pick__title">Website design</span><span class="pick__desc">Marketing sites &amp; landing pages</span></span>
+                </span>
+              </label>
+              <label class="pick">
+                <input type="checkbox" name="services" value="Product design">
+                <span class="pick__box">
+                  <span class="pick__icon" aria-hidden="true"><svg><use href="#i-product"/></svg></span>
+                  <span class="pick__text"><span class="pick__title">Product design</span><span class="pick__desc">Mobile apps, SaaS &amp; dashboards</span></span>
+                </span>
+              </label>
+              <label class="pick">
+                <input type="checkbox" name="services" value="Marketing design">
+                <span class="pick__box">
+                  <span class="pick__icon" aria-hidden="true"><svg><use href="#i-marketing"/></svg></span>
+                  <span class="pick__text"><span class="pick__title">Marketing design</span><span class="pick__desc">Social posts, YouTube thumbnails, ads &amp; campaigns</span></span>
+                </span>
+              </label>
             </div>
           </fieldset>
 

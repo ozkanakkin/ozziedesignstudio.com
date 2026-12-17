@@ -1,7 +1,7 @@
 /* Ozzie — small, dependency-free interactions.
    Header state · mobile menu · active nav link · page light clouds · hero photo canvas ·
    soft scroll reveal (+ word-by-word headlines) · animated numbers · copy email ·
-   package → form prefill · quote form (chip ticks, progress line, send animation) · project gallery */
+   package → form prefill · quote form (service card ticks, progress line, send animation) · project gallery */
 (() => {
   const root = document.documentElement;
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -327,9 +327,9 @@
 
   /* "Get my quote" on a package pre-selects that service in the form;
      data-prefill-message also starts the message (only if it is still empty) */
-  document.querySelectorAll("[data-prefill]").forEach((link) => {
+  document.querySelectorAll("[data-prefill], [data-prefill-message]").forEach((link) => {
     link.addEventListener("click", () => {
-      const box = document.querySelector('input[name="services"][value="' + link.dataset.prefill + '"]');
+      const box = link.dataset.prefill && document.querySelector('input[name="services"][value="' + link.dataset.prefill + '"]');
       if (box) { box.checked = true; box.dispatchEvent(new Event("change", { bubbles: true })); }
       const message = document.getElementById("f-message");
       if (link.dataset.prefillMessage && message && !message.value.trim()) {
@@ -354,9 +354,9 @@
       if (state === "success") status.insertAdjacentHTML("afterbegin", TICK);
     };
 
-    // Chips: a small tick that is drawn in when the chip is picked
-    form.querySelectorAll(".chip span").forEach((chip) => {
-      chip.insertAdjacentHTML("afterbegin", '<svg class="chip__tick" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.2 6.4l2.4 2.4 5.2-5.4"/></svg>');
+    // Service cards: a lime tick that pops in and is drawn when the card is picked
+    form.querySelectorAll(".pick__box").forEach((box) => {
+      box.insertAdjacentHTML("beforeend", '<svg class="pick__tick" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path pathLength="1" d="M6 10.4l2.7 2.7 5.3-5.6"/></svg>');
     });
     btn.insertAdjacentHTML("beforeend", '<span class="btn__dots" aria-hidden="true"><i></i><i></i><i></i></span>');
 
