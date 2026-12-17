@@ -360,7 +360,7 @@
     });
     btn.insertAdjacentHTML("beforeend", '<span class="btn__dots" aria-hidden="true"><i></i><i></i><i></i></span>');
 
-    // Progress line: one step each for name, a valid email, a service, a budget and the message.
+    // Progress line: one step each for name, a valid email, a service and the message.
     // The send button looks "ready" once the required fields are valid.
     const progress = form.querySelector("[data-form-progress]");
     const count = form.querySelector("[data-progress-count]");
@@ -372,7 +372,6 @@
       () => nameField.value.trim() !== "",
       () => emailField.value.trim() !== "" && emailField.validity.valid,
       () => !!form.querySelector('input[name="services"]:checked'),
-      () => !!form.querySelector('input[name="budget"]:checked'),
       () => messageField.value.trim() !== "",
     ];
     let sent = false;                                // just sent: the line stays full until the next edit
